@@ -1,0 +1,11 @@
+# Kitty runtime / generated
+session.kitty
+*.log
+*.pid
+
+# Backup / picker leftovers
+*.bak
+current-theme.conf.bak
+
+# npm artifacts (regenerable from package.json + lockfile)
+tools/**/node_modules/

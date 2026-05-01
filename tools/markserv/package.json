@@ -1,0 +1,12 @@
+{
+  "name": "kitty-markdown-tools",
+  "version": "1.0.0",
+  "description": "Markdown preview tools bundled with kitty config",
+  "private": true,
+  "scripts": {
+    "preview": "markserv"
+  },
+  "dependencies": {
+    "markserv": "^1.17.4"
+  }
+}
